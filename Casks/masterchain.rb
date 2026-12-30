@@ -2,7 +2,7 @@
 # there). Tools/update-cask.sh sets version and sha256 after `make dist` for a release.
 cask "masterchain" do
   version "8.5.1"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "dfdb28d57749f681466f9dc35276cb4f7c19202e7adda1fafb8b766ee0be1bb4"
 
   url "https://github.com/lhpt2/masterchain/releases/download/v#{version}/MasterChain-#{version}.dmg"
   name "MasterChain"
