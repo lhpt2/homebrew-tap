@@ -15,7 +15,7 @@ cask "masterchain" do
   end
 
   # 14.2: the process tap APIs it records the system's audio with
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "MasterChain.app"
   binary "#{appdir}/MasterChain.app/Contents/Resources/masterchain"
