@@ -1,9 +1,8 @@
 # Homebrew cask for MasterChain, for the tap lhpt2/homebrew-tap (copy it to Casks/masterchain.rb
 # there). Tools/update-cask.sh sets version and sha256 after `make dist` for a release.
 cask "masterchain" do
-  version "9.4.1"
-  sha256 "2030430fa3395ac759038a2718510b968200f33f8769e2dc4d1dad985c06fbcc"
-
+  version "10.0.2" 
+  sha256 "11731b1af670a33eb3e66ba06c450d62aced3a849f3f330b576d7c23bc0fd7a8"
   url "https://github.com/lhpt2/masterchain/releases/download/v#{version}/MasterChain-#{version}.dmg"
   name "MasterChain"
   desc "Play the Mac's audio on several outputs of an audio interface, with mixes and effects"
