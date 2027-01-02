@@ -1,7 +1,7 @@
 # Homebrew cask for MasterChain, for the tap lhpt2/homebrew-tap (copy it to Casks/masterchain.rb
 # there). Tools/update-cask.sh sets version and sha256 after `make dist` for a release.
 cask "masterchain" do
-  version "10.0.2" 
+  version "10.0.2"
   sha256 "11731b1af670a33eb3e66ba06c450d62aced3a849f3f330b576d7c23bc0fd7a8"
   url "https://github.com/lhpt2/masterchain/releases/download/v#{version}/MasterChain-#{version}.dmg"
   name "MasterChain"
